@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: budgeting
+
+  ai:
+    google:
+      genai:
+        api-key: "SUACHAVE"
+
+    openai:
+      api-key: "SUACHAVE"
+      audio:
+        transcription:
+          language: pt
+          temperature: 0
+          response-format: text
+          prompt: "Áudio em português brasileiro"
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/minha_api
+    username: spring
+    password: spring
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
